@@ -1,4 +1,3 @@
-````markdown
 # 📧 Email Automation & Reminder System
 
 <div align="center">
